@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Insurance Portfolio Review for Joseph Cox, prepared by Carriage Hill Insurance as of December 3, 2026.">
+  <title>Joseph Cox — Insurance Portfolio Review</title>
+  <style>
+    :root {
+      --navy: #0b2545;
+      --navy-2: #12355b;
+      --navy-soft: #1b4a7a;
+      --ink: #1e293b;
+      --muted: #64748b;
+      --line: #e2e8f0;
+      --paper: #f6f8fb;
+      --card: #ffffff;
+      --red: #b42318;
+      --red-bg: #fef3f2;
+      --red-line: #f5c2be;
+      --amber: #92400e;
+      --amber-bg: #fff7ed;
+      --amber-line: #fdba74;
+      --green: #166534;
+      --green-bg: #f0fdf4;
+      --blue: #1d4ed8;
+      --gold: #c9a227;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.5;
+      font-size: 16px;
+    }
+    a { color: var(--navy-soft); }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 20px 64px; }
+    header.hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 60%, #1a4e7a 100%);
+      color: #fff;
+      border-radius: 18px;
+      padding: 32px 36px 30px;
+      box-shadow: 0 12px 30px rgba(11, 37, 69, 0.18);
+    }
+    header.hero .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 12px;
+      color: #cbd5e1;
+      margin: 0 0 8px;
+      font-weight: 600;
+    }
+    header.hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(28px, 4vw, 38px);
+      letter-spacing: -0.02em;
+      font-weight: 700;
+    }
+    header.hero p { margin: 0; color: #dbe7f3; max-width: 720px; }
+    header.hero .meta { margin-top: 16px; color: #b6c7d9; font-size: 14px; }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin: 20px 0 8px;
+    }
+    .kpi {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 18px 18px 16px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    .kpi b {
+      display: block;
+      font-size: 26px;
+      color: var(--navy);
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+    }
+    .kpi span {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-weight: 600;
+    }
+    .kpi.alert { border-color: var(--red-line); background: var(--red-bg); }
+    .kpi.alert b { color: var(--red); }
+    .banner {
+      margin: 18px 0;
+      background: var(--red-bg);
+      border: 1px solid var(--red-line);
+      color: #7a271a;
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+    .banner strong { color: var(--red); }
+    h2 {
+      color: var(--navy);
+      font-size: 22px;
+      margin: 36px 0 12px;
+      letter-spacing: -0.02em;
+    }
+    h2 .sub {
+      display: block;
+      font-size: 14px;
+      color: var(--muted);
+      font-weight: 500;
+      letter-spacing: 0;
+      margin-top: 4px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; min-width: 780px; }
+    th {
+      text-align: left;
+      background: var(--navy);
+      color: #fff;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 12px 14px;
+      font-weight: 600;
+    }
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+      font-size: 14.5px;
+    }
+    tr:last-child td { border-bottom: 0; }
+    td.right, th.right { text-align: right; }
+    .addr { font-weight: 700; color: var(--navy); }
+    .city { color: var(--muted); font-size: 13px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; }
+    .pill {
+      display: inline-block;
+      border-radius: 999px;
+      padding: 2px 9px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .pill.ok { background: var(--green-bg); color: var(--green); }
+    .pill.warn { background: var(--amber-bg); color: var(--amber); }
+    .pill.bad { background: #fee2e2; color: var(--red); }
+    .pill.quote { background: #eff6ff; color: var(--blue); }
+    tr.bad td { background: #fff5f5; }
+    tr.warn td { background: #fffbeb; }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 16px;
+    }
+    .note { color: var(--muted); font-size: 13px; margin: 10px 2px 0; }
+    ol.actions, ul.plain { margin: 0; padding: 0 0 0 20px; }
+    ol.actions li, .action {
+      margin: 0 0 12px;
+    }
+    .action-list { display: flex; flex-direction: column; gap: 10px; padding: 16px; }
+    .action {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 12px;
+      margin: 0;
+      padding: 14px 14px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #fff;
+    }
+    .action .num {
+      width: 36px; height: 36px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      background: var(--navy); color: #fff; font-weight: 700;
+    }
+    .action.urgent { border-color: var(--red-line); background: var(--red-bg); }
+    .action.urgent .num { background: var(--red); }
+    .action.soon { border-color: var(--amber-line); background: var(--amber-bg); }
+    .action.soon .num { background: #c2410c; }
+    .action h3 { margin: 0 0 4px; font-size: 16px; color: var(--navy); }
+    .action p { margin: 0; color: #334155; font-size: 14.5px; }
+    .timeline { padding: 8px 20px 16px; }
+    .t-item {
+      display: grid;
+      grid-template-columns: 140px 28px 1fr;
+      gap: 8px;
+      align-items: stretch;
+    }
+    .t-date { color: var(--muted); font-size: 13px; padding-top: 14px; text-align: right; }
+    .t-rail { position: relative; }
+    .t-rail:before {
+      content: "";
+      position: absolute;
+      left: 12px; top: 0; bottom: 0;
+      width: 2px; background: var(--line);
+    }
+    .t-item:first-child .t-rail:before { top: 22px; }
+    .t-item:last-child .t-rail:before { bottom: calc(100% - 22px); }
+    .dot {
+      width: 12px; height: 12px; border-radius: 50%;
+      background: var(--navy-soft);
+      border: 3px solid #dbe7f3;
+      position: absolute; left: 4px; top: 18px;
+    }
+    .dot.bad { background: var(--red); border-color: #fecaca; }
+    .dot.warn { background: #d97706; border-color: #fde68a; }
+    .t-body { padding: 10px 0 16px; }
+    .t-body b { color: var(--navy); }
+    .bars { padding: 18px 20px 8px; }
+    .bar-row { display: grid; grid-template-columns: 160px 1fr 100px; gap: 12px; align-items: center; margin: 0 0 12px; }
+    .track { background: #e8eef5; height: 12px; border-radius: 99px; overflow: hidden; }
+    .fill { height: 12px; background: linear-gradient(90deg, var(--navy-soft), #2f6fb5); border-radius: 99px; }
+    .bar-row b { text-align: right; color: var(--navy); }
+    footer.ft {
+      margin-top: 36px;
+      background: var(--navy);
+      color: #dbe7f3;
+      border-radius: 16px;
+      padding: 22px 24px;
+    }
+    footer.ft b { color: #fff; }
+    footer.ft p { margin: 6px 0 0; font-size: 13px; color: #9fb0c3; }
+    .contact { font-size: 15px; color: #fff; margin: 0; }
+    .contact a { color: #fff; }
+    @media (max-width: 900px) {
+      .kpis, .grid-2 { grid-template-columns: 1fr 1fr; }
+      .bar-row { grid-template-columns: 1fr; gap: 4px; }
+      .bar-row b { text-align: left; }
+      .t-item { grid-template-columns: 28px 1fr; }
+      .t-date { grid-column: 2; text-align: left; padding-top: 12px; }
+      .t-rail { grid-row: 1 / span 2; }
+    }
+    @media (max-width: 620px) {
+      .wrap { padding: 12px 12px 40px; }
+      header.hero { padding: 22px 18px; border-radius: 14px; }
+      .kpis { grid-template-columns: 1fr; }
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { background: #fff; }
+      header.hero, footer.ft { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .wrap { max-width: none; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <p class="eyebrow">Carriage Hill Insurance</p>
+      <h1>Joseph Cox — Insurance Portfolio Review</h1>
+      <p>A complete look at the active property policies, an expired flood policy, a commercial equipment floater, and open quotes currently on file.</p>
+      <p class="meta">Prepared by Eric Scott &nbsp;·&nbsp; Thursday, December 3, 2026 &nbsp;·&nbsp; Figures from agency records as of this date</p>
+    </header>
+
+    <section class="kpis" aria-label="Portfolio snapshot">
+      <div class="kpi"><b>8</b><span>Active insured properties</span></div>
+      <div class="kpi"><b>$25,248.91</b><span>Total annual premium on file</span></div>
+      <div class="kpi alert"><b>1 expired</b><span>Flood policy needs attention</span></div>
+      <div class="kpi"><b>5</b><span>Recommended review items</span></div>
+    </section>
+
+    <div class="banner">
+      <strong>Urgent:</strong> The flood policy at <strong>210 Palisades Rd</strong> (American Strategic / ASI Flood, policy FLD674552) expired on November 25, 2026 — 8 days before this review. We should confirm right away whether coverage is still in force or has lapsed, and quote a replacement if needed.
+    </div>
+
+    <h2>Active insured properties <span class="sub">Eight dwellings currently in force &nbsp;·&nbsp; Combined annual premium $16,237.91</span></h2>
+    <div class="card">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Property</th>
+              <th>Carrier / coverage</th>
+              <th>Policy number</th>
+              <th class="right">Annual premium</th>
+              <th>Effective</th>
+              <th>Renewal</th>
+              <th>Time to renewal</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="warn">
+              <td><div class="addr">108 Linden Ave</div></td>
+              <td>Safeco<br><span class="city">Dwelling Fire (DP-3)</span></td>
+              <td class="mono">OK7921888</td>
+              <td class="right">$2,459.96</td>
+              <td>Apr 14, 2026</td>
+              <td>Apr 14, 2027</td>
+              <td><span class="pill warn">132 days</span></td>
+            </tr>
+            <tr>
+              <td><div class="addr">413 Logan St</div></td>
+              <td>Safeco<br><span class="city">Dwelling Fire (DP-3)</span></td>
+              <td class="mono">OK7982159</td>
+              <td class="right">$2,513.28</td>
+              <td>Aug 12, 2026</td>
+              <td>Aug 12, 2027</td>
+              <td><span class="pill ok">252 days</span></td>
+            </tr>
+            <tr>
+              <td><div class="addr">411 Logan St</div></td>
+              <td>Safeco<br><span class="city">Dwelling Fire (DP-3)</span></td>
+              <td class="mono">OK7982158</td>
+              <td class="right">$2,357.40</td>
+              <td>Aug 12, 2026</td>
+              <td>Aug 12, 2027</td>
+              <td><span class="pill ok">252 days</span></td>
+            </tr>
+            <tr>
+              <td><div class="addr">239 Donalynn Dr</div><div class="city">Frankfort, KY 40601</div></td>
+              <td>Travelers Indemnity<br><span class="city">Landlord Dwelling (DP-3)</span></td>
+              <td class="mono">618879029-653-1</td>
+              <td class="right">$2,019.42</td>
+              <td>Jun 11, 2026</td>
+              <td>Jun 11, 2027</td>
+              <td><span class="pill ok">190 days</span></td>
+            </tr>
+            <tr>
+              <td><div class="addr">515 Mooreland Ave</div><div class="city">Harrodsburg, KY</div></td>
+              <td>American Modern<br><span class="city">Dwelling Fire (DP-1)</span></td>
+              <td class="mono">071106013972</td>
+              <td class="right">$1,816.21</td>
+              <td>Jun 29, 2026</td>
+              <td>Jun 29, 2027</td>
+              <td><span class="pill ok">208 days</span></td>
+            </tr>
+            <tr>
+              <td><div class="addr">210 Nichols St</div><div class="city">Danville, KY</div></td>
+              <td>American Modern<br><span class="city">Dwelling Fire</span></td>
+              <td class="mono">071106230472</td>
+              <td class="right">$1,549.75</td>
+              <td>Oct 8, 2026</td>
+              <td>Oct 8, 2027</td>
+              <td><span class="pill ok">309 days</span></td>
+            </tr>
+            <tr>
+              <td><div class="addr">131 Elizabeth St</div><div class="city">Frankfort, KY</div></td>
+              <td>American Modern<br><span class="city">Dwelling Fire (DP-1)</span></td>
+              <td class="mono">071104816504</td>
+              <td class="right">$1,286.36</td>
+              <td>Nov 21, 2026</td>
+              <td>Nov 21, 2027</td>
+              <td><span class="pill ok">353 days</span></td>
+            </tr>
+            <tr>
+              <td><div class="addr">210 Palisades Rd</div></td>
+              <td>Safeco<br><span class="city">Dwelling Fire (DP-3)</span></td>
+              <td class="mono">OK7860803</td>
+              <td class="right">$2,235.53</td>
+              <td>Nov 25, 2026</td>
+              <td>Nov 25, 2027</td>
+              <td><span class="pill ok">357 days</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <p class="note">108 Linden Ave is highlighted because it is the soonest dwelling renewal and one of the higher premiums. The dwelling policy at 210 Palisades Rd is in force; the flood policy at the same address is listed separately below.</p>
+
+    <h2>Other coverage on file <span class="sub">Expired flood policy and the 1943 Union Hill LLC equipment floater</span></h2>
+    <div class="card">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Carrier / coverage</th>
+              <th>Policy number</th>
+              <th class="right">Annual premium</th>
+              <th>Effective</th>
+              <th>Renewal / expiration</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="bad">
+              <td><div class="addr">210 Palisades Rd</div><div class="city">Flood coverage</div></td>
+              <td>American Strategic (ASI Flood)<br><span class="city">Flood</span></td>
+              <td class="mono">FLD674552</td>
+              <td class="right">$5,788.00</td>
+              <td>Nov 25, 2025</td>
+              <td>Nov 25, 2026</td>
+              <td><span class="pill bad">Expired 8 days ago</span></td>
+            </tr>
+            <tr class="warn">
+              <td><div class="addr">1943 Union Hill LLC</div><div class="city">Commercial scheduled equipment</div></td>
+              <td>Liberty Mutual<br><span class="city">Equipment Floater</span></td>
+              <td class="mono">BMO70303817</td>
+              <td class="right">$3,223.00</td>
+              <td>Mar 6, 2026</td>
+              <td>Mar 6, 2027</td>
+              <td><span class="pill warn">93 days to renewal</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <p class="note">Premium on file: eight dwellings $16,237.91 + flood $5,788.00 = $22,025.91; plus the equipment floater $3,223.00 = <strong>$25,248.91</strong>. Countdown is measured from December 3, 2026. The flood premium is shown as last billed; it is not confirmed as renewed.</p>
+
+    <div class="grid-2">
+      <div>
+        <h2>Renewal timeline</h2>
+        <div class="card timeline">
+          <div class="t-item">
+            <div class="t-date">Nov 25, 2026</div>
+            <div class="t-rail"><span class="dot bad"></span></div>
+            <div class="t-body"><b>210 Palisades Rd — Flood</b><br>ASI Flood FLD674552 · $5,788.00 · Expired 8 days ago</div>
+          </div>
+          <div class="t-item">
+            <div class="t-date">Mar 6, 2027</div>
+            <div class="t-rail"><span class="dot warn"></span></div>
+            <div class="t-body"><b>1943 Union Hill LLC — Equipment Floater</b><br>Liberty Mutual BMO70303817 · $3,223.00 · 93 days</div>
+          </div>
+          <div class="t-item">
+            <div class="t-date">Apr 14, 2027</div>
+            <div class="t-rail"><span class="dot warn"></span></div>
+            <div class="t-body"><b>108 Linden Ave — Dwelling (DP-3)</b><br>Safeco OK7921888 · $2,459.96 · 132 days</div>
+          </div>
+          <div class="t-item">
+            <div class="t-date">Jun 11, 2027</div>
+            <div class="t-rail"><span class="dot"></span></div>
+            <div class="t-body"><b>239 Donalynn Dr — Landlord Dwelling</b><br>Travelers 618879029-653-1 · $2,019.42 · 190 days</div>
+          </div>
+          <div class="t-item">
+            <div class="t-date">Jun 29, 2027</div>
+            <div class="t-rail"><span class="dot"></span></div>
+            <div class="t-body"><b>515 Mooreland Ave — Dwelling (DP-1)</b><br>American Modern 071106013972 · $1,816.21 · 208 days</div>
+          </div>
+          <div class="t-item">
+            <div class="t-date">Aug 12, 2027</div>
+            <div class="t-rail"><span class="dot"></span></div>
+            <div class="t-body"><b>411 &amp; 413 Logan St — Dwelling (DP-3)</b><br>Safeco OK7982158 and OK7982159 · $2,357.40 and $2,513.28 · 252 days. Best quoted together.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-date">Oct 8, 2027</div>
+            <div class="t-rail"><span class="dot"></span></div>
+            <div class="t-body"><b>210 Nichols St — Dwelling Fire</b><br>American Modern 071106230472 · $1,549.75 · 309 days</div>
+          </div>
+          <div class="t-item">
+            <div class="t-date">Nov 21, 2027</div>
+            <div class="t-rail"><span class="dot"></span></div>
+            <div class="t-body"><b>131 Elizabeth St — Dwelling (DP-1)</b><br>American Modern 071104816504 · $1,286.36 · 353 days</div>
+          </div>
+          <div class="t-item">
+            <div class="t-date">Nov 25, 2027</div>
+            <div class="t-rail"><span class="dot"></span></div>
+            <div class="t-body"><b>210 Palisades Rd — Dwelling (DP-3)</b><br>Safeco OK7860803 · $2,235.53 · 357 days</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h2>Annual premium by carrier</h2>
+        <div class="card bars">
+          <div class="bar-row"><span>Safeco</span><div class="track"><div class="fill" style="width:100%"></div></div><b>$9,566.17</b></div>
+          <div class="bar-row"><span>ASI Flood</span><div class="track"><div class="fill" style="width:60.5%"></div></div><b>$5,788.00</b></div>
+          <div class="bar-row"><span>American Modern</span><div class="track"><div class="fill" style="width:48.6%"></div></div><b>$4,652.32</b></div>
+          <div class="bar-row"><span>Liberty Mutual</span><div class="track"><div class="fill" style="width:33.7%"></div></div><b>$3,223.00</b></div>
+          <div class="bar-row"><span>Travelers</span><div class="track"><div class="fill" style="width:21.1%"></div></div><b>$2,019.42</b></div>
+          <p class="note">Safeco is the largest share of in-force dwelling premium. The ASI Flood amount is the expired Palisades policy as last billed.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2>Recommended next steps</h2>
+    <div class="action-list">
+      <div class="action urgent">
+        <div class="num">1</div>
+        <div>
+          <h3>Confirm flood coverage at 210 Palisades Rd</h3>
+          <p>The ASI Flood policy FLD674552 expired November 25, 2026 and did not show as renewed as of December 3. This is the first priority: confirm whether coverage lapsed and, if it did, arrange a replacement quote.</p>
+        </div>
+      </div>
+      <div class="action soon">
+        <div class="num">2</div>
+        <div>
+          <h3>Start the 108 Linden Ave renewal review</h3>
+          <p>This Safeco dwelling policy (OK7921888, $2,459.96) is the soonest active home renewal — April 14, 2027, in 132 days — and carries a relatively high premium. A prior American Modern dwelling policy on this address was cancelled on December 2, 2026.</p>
+        </div>
+      </div>
+      <div class="action soon">
+        <div class="num">3</div>
+        <div>
+          <h3>Review the 1943 Union Hill LLC equipment floater</h3>
+          <p>The Liberty Mutual floater (BMO70303817, $3,223.00) renews March 6, 2027, in 93 days. Worth a coverage and pricing review before that date.</p>
+        </div>
+      </div>
+      <div class="action">
+        <div class="num">4</div>
+        <div>
+          <h3>Quote 411 and 413 Logan St together</h3>
+          <p>Both are Safeco DP-3 policies renewing August 12, 2027. 413 Logan St ($2,513.28) is the highest non-flood dwelling premium in the portfolio; 411 Logan St is $2,357.40. These neighboring properties should be marketed as a pair.</p>
+        </div>
+      </div>
+      <div class="action">
+        <div class="num">5</div>
+        <div>
+          <h3>Decide on open quotes that were never bound</h3>
+          <p>An American Modern quote of $2,417.97 for 725 &amp; 725½ Dabney St, Frankfort, KY (239 Donalynn LLC) was issued but never bound. A Liberty Mutual quote of $1,238.76 for 210 Nichols St was also left unbound, pending the roof-replacement year. Neither figure is included in the $25,248.91 total.</p>
+        </div>
+      </div>
+      <div class="action">
+        <div class="num">6</div>
+        <div>
+          <h3>Verify the account status at 131 Elizabeth St</h3>
+          <p>A $128.64 past-due amount was previously noted on the American Modern policy (071104816504, $1,286.36). That balance has not been re-verified and should be confirmed so the policy stays in good standing.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2>Open quotes <span class="sub">Not bound, and not included in the annual premium total</span></h2>
+    <div class="card">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Property</th>
+              <th>Carrier</th>
+              <th>Quote number</th>
+              <th class="right">Quoted premium</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><div class="addr">725 &amp; 725½ Dabney St</div><div class="city">Frankfort, KY 40601 · 239 Donalynn LLC</div></td>
+              <td>American Modern</td>
+              <td class="mono">005-252-68-57</td>
+              <td class="right">$2,417.97</td>
+              <td><span class="pill quote">Quote only — never bound</span></td>
+            </tr>
+            <tr>
+              <td><div class="addr">210 Nichols St</div><div class="city">Danville, KY</div></td>
+              <td>Liberty Mutual</td>
+              <td class="mono">—</td>
+              <td class="right">$1,238.76</td>
+              <td><span class="pill quote">Unbound — paused for roof year</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h2>Carrier service &amp; claims</h2>
+    <div class="card">
+      <div class="table-wrap">
+        <table style="min-width:520px">
+          <thead>
+            <tr>
+              <th>Carrier</th>
+              <th>Phone</th>
+              <th>Best use</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><b>Safeco</b></td><td class="mono">1-800-332-3226</td><td>Customer service and claims</td></tr>
+            <tr><td><b>American Modern</b></td><td class="mono">1-800-543-2644</td><td>Customer service (claims: 1-800-375-2075)</td></tr>
+            <tr><td><b>Travelers</b></td><td class="mono">1-800-252-4633</td><td>Claims (service: 1-888-564-5043)</td></tr>
+            <tr><td><b>ASI Flood (American Strategic)</b></td><td class="mono">1-866-511-0793</td><td>Flood claims (home claims: 1-866-274-5677)</td></tr>
+            <tr><td><b>Liberty Mutual Business</b></td><td class="mono">1-800-362-0000</td><td>Claims, mid/large business (small business: 1-844-325-2467)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <footer class="ft">
+      <p class="contact"><b>Eric Scott · Carriage Hill Insurance</b><br>
+      <a href="mailto:escott@carriagehillinsurance.com">escott@carriagehillinsurance.com</a> · 859-420-2979</p>
+      <p>This review summarizes agency records as of Thursday, December 3, 2026 (America/New_York). It is not a policy, declaration page, or proof of insurance. Premiums, dates, and status should be confirmed against the current policy documents. Carrier phone numbers are from public sources. Please contact Eric Scott with questions or to request quotes.</p>
+    </footer>
+  </div>
+</body>
+</html>
